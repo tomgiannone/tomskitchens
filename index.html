@@ -262,15 +262,8 @@
       .filter-clear.show { visibility: visible; }
       .filter-clear:hover { color: var(--accent); border-bottom-color: var(--accent); }
       @media (max-width: 600px) {
-        .filter-tabs {
-          flex-wrap: nowrap;
-          justify-content: flex-start;
-          overflow-x: auto;
-          width: 100%;
-          padding-bottom: 0.25rem;
-          scrollbar-width: none;
-        }
-        .filter-tabs::-webkit-scrollbar { display: none; }
+        .filter-tabs { gap: 0.4rem; }
+        .filter-tabs .filter-pill { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
         .filter-select-wrap { width: 100%; justify-content: center; }
         .filter-select-label { width: 5rem; text-align: right; }
         select.filter-select { flex: 1; max-width: 260px; }
